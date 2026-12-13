@@ -3,7 +3,7 @@
 // Сложи ID-то от Meta Events Manager → Atlantic Drive - Website.
 // Докато е празно, нищо не се зарежда и нищо не гърми.
 (function () {
-  var PIXEL_ID = ""; // напр. "1234567890123456"
+  var PIXEL_ID = "40538218055824227"; // напр. "1234567890123456"
 
   // заявка за Lead – вика се САМО след успешен отговор от API-то
   window.adTrackLead = function (params) {
